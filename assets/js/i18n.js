@@ -1,0 +1,427 @@
+/* ==========================================================================
+   Petz Planet Global — Bilingual Localization Dictionary (EN / BM)
+   ========================================================================== */
+
+window.PPG_I18N = {
+  en: {
+    promo_text: "School Holiday & Festive Cat Hotel slots are filling fast in Taman Melawati.",
+    promo_cta: "Reserve via WhatsApp",
+
+    nav_hotel: "Pet Hotel",
+    nav_grooming: "Pet Grooming",
+    nav_mart: "Pet Mart",
+    nav_gallery: "Gallery",
+    nav_location: "Location",
+    nav_cta: "Book via WhatsApp",
+
+    hero_badge: "Taman Melawati, Kuala Lumpur • 1st Floor Above Farmasi Melawati",
+    hero_title: "Complete Pet Care Under One Roof in Taman Melawati.",
+    hero_subtitle:
+      "Air-conditioned Cat Hotel with 24h CCTV, gentle Cat Saloon Grooming, and a stocked neighborhood Pet Mart — all on Jalan E-1, Phase 4.",
+    hero_cta_primary: "Book via WhatsApp",
+    hero_cta_secondary: "Explore Services",
+    trust_rating: "4.8★ Rated Local Pet Hub",
+    trust_cctv: "24h CCTV & Air-Cond Suites",
+    trust_walkin: "Walk-In Pet Mart Daily",
+    trust_wa: "Instant WhatsApp Booking",
+    hero_status_title: "Open Today • Taman Melawati",
+    hero_status_hours: "Mon–Sat 10:00 AM–7:00 PM • Sun 10:00 AM–2:00 PM",
+
+    pillars_eyebrow: "Three Pillars, One Trusted Space",
+    pillars_title: "Everything your cat needs, steps away in Phase 4.",
+    pillars_lead:
+      "Whether you are traveling outstation, scheduling a monthly bath, or restocking cat litter on your way home, Petz Planet Global keeps care effortless.",
+
+    p1_badge: "Pet Hotel",
+    p1_title: "Air-Cond Cat Boarding",
+    p1_desc:
+      "Superior & Deluxe ventilated suites with 24-hour CCTV, premium food, filtered water, and 2x daily playtime outside the cage.",
+    p1_price: "From RM35 / night",
+    p1_link: "Estimate stay",
+
+    p2_badge: "Pet Grooming",
+    p2_title: "Gentle Cat Saloon",
+    p2_desc:
+      "Calm, stress-free Basic Grooming and Lion Cut styling with blow-dry, ear & face cleaning, nail trim, and sanitary care.",
+    p2_price: "From RM45 / session",
+    p2_link: "Book slot",
+
+    p3_badge: "Pet Mart",
+    p3_title: "Curated Pet Supplies",
+    p3_desc:
+      "Dry & wet food, treats, tofu & bentonite litter, toys, and supplements. Check brand stock on WhatsApp before walking in.",
+    p3_price: "Walk-in & Stock Check",
+    p3_link: "Browse aisles",
+
+    hotel_eyebrow: "Pet Hotel • Taman Melawati",
+    hotel_title: "Safe, cool, stress-free stays while you travel.",
+    hotel_lead:
+      "Designed for peace of mind. Every boarding guest enjoys full air-conditioning with fresh air ventilation, 24-hour CCTV monitoring, and twice-daily supervised playtime.",
+    hotel_cap_1: "Clean, ventilated multi-level cat suites with filtered water",
+    hotel_cap_2: "2x daily supervised playtime outside the cage",
+    hotel_sup_name: "Superior Suite",
+    hotel_sup_tag: "Up to 2 Cats",
+    hotel_sup_extra: "Max 2 cats • +RM15/night for additional cat",
+    hotel_del_name: "Deluxe Condo",
+    hotel_del_tag: "Most Popular",
+    hotel_del_extra: "Max 3 cats • +RM15/night for additional cat",
+    hotel_f_food: "Premium food & filtered water",
+    hotel_f_litter: "Premium cat litter",
+    hotel_f_play: "2x playtime outside cage daily",
+    hotel_f_ac: "Fully air-conditioned with air ventilation",
+    hotel_f_cctv: "24 hours CCTV monitoring",
+    hotel_f_bed: "Soft plush bedding included",
+    hotel_f_toy: "One cat toy inside suite",
+    hotel_checklist_title: "Mandatory Check-In Checklist",
+    hotel_ratecard_btn: "View Official Rate Card",
+    chk_1: "Up-to-date vaccination card (bring physical card or photo)",
+    chk_2: "Flea & tick prevention up to date before check-in",
+    chk_3: "Bring own food if your cat is on a special or prescription diet",
+    chk_4: "Cats must be healthy and free from contagious symptoms",
+
+    est_title: "Quick Stay Estimator",
+    est_desc: "Calculate your stay and send a pre-filled booking inquiry directly to our WhatsApp.",
+    est_room_label: "Suite Tier",
+    est_cats_label: "Number of Cats",
+    est_checkin: "Check-in Date",
+    est_checkout: "Check-out Date",
+    est_notes: "Special Diet / Notes (Optional)",
+    est_notes_ph: "e.g., Indoor cat, brings own kibbles, needs daily photo update",
+    est_total_label: "Estimated Stay Total",
+    est_btn: "Book Pet Hotel via WhatsApp",
+
+    groom_eyebrow: "Pet Grooming • Cat Saloon",
+    groom_title: "Fresh coat, neat paws, zero rush.",
+    groom_lead:
+      "Our Taman Melawati cat grooming saloon keeps every session calm and hygienic — from monthly maintenance baths to full Lion Cut styling.",
+    groom_cap_1: "Calm, gentle drying & coat care on sanitized tables",
+    groom_cap_2: "Fluffy, tangle-free finish with neat paws and bright eyes",
+    groom_basic_name: "Basic Grooming",
+    groom_basic_tag: "Monthly Care",
+    groom_basic_note: "Short & Medium Hair: RM45 • Long Hair: RM55 – RM70",
+    groom_lion_name: "Basic Grooming + Lion Cut",
+    groom_lion_tag: "Full Styling",
+    groom_lion_note: "Complete hygiene bath + full Lion Cut coat trim (RM80 – RM110)",
+    groom_f1: "Bath with gentle basic shampoo",
+    groom_f2: "Warm, low-stress blow dry",
+    groom_f3: "Ears, eyes & face clean up",
+    groom_f4: "Precision nails trimming",
+    groom_f5: "Paws & sanitary trimming",
+    groom_f6: "Full Lion Cut shave / coat styling",
+    groom_f7: "De-matting inspection & gentle finishing",
+    groom_addons_title: "Optional Add-On Treatments (Ask for Quote)",
+    addon_med: "Medicated Bath",
+    addon_deshed: "De-Shedding Treatment",
+    addon_flea: "Flea & Tick Treatment",
+    addon_demat: "Heavy De-Matting",
+
+    gq_title: "Quick Grooming Slot Inquiry",
+    gq_desc: "Pick your cat's coat length and preferred day to lock a weekend or weekday slot fast.",
+    gq_pkg_label: "Package & Coat Type",
+    gq_addons_label: "Add-On Treatments (Optional)",
+    gq_day_label: "Preferred Day / Time",
+    gq_pet_label: "Cat Breed / Name (Optional)",
+    gq_pet_ph: "e.g., Mimi (Persian, 4kg)",
+    gq_est_label: "Package Reference Rate",
+    gq_btn: "Book Grooming Slot via WhatsApp",
+
+    mart_eyebrow: "Pet Mart • Retail Store",
+    mart_title: "Neighborhood essentials, ready on the 1st floor.",
+    mart_lead:
+      "Stock up on trusted food, litter, treats, and daily accessories in Taman Melawati — or WhatsApp us first to confirm your favorite brand is on the shelf.",
+    mart_box_title: "Looking for a specific brand or flavor?",
+    mart_box_desc:
+      "Type the product name below and tap once to confirm real-time shelf stock with our Taman Melawati team before driving over.",
+    mart_input_ph: "e.g., Tofu cat litter, Royal Canin Indoor 2kg...",
+    mart_search_btn: "Check Stock on WhatsApp",
+    mart_c1_t: "Dry & Wet Food",
+    mart_c1_d: "Kitten, adult, hairball & sensitive formulas from trusted brands.",
+    mart_c2_t: "Treats & Snacks",
+    mart_c2_d: "Creamy lickable treats, freeze-dried meat, and dental bites.",
+    mart_c3_t: "Cat Litter & Hygiene",
+    mart_c3_d: "Tofu, bentonite & clumping litter, trays, scoops & deodorizers.",
+    mart_c4_t: "Toys & Accessories",
+    mart_c4_d: "Scratching posts, interactive wands, ceramic bowls & carriers.",
+    mart_c5_t: "Supplements & Care",
+    mart_c5_d: "Coat vitamins, immune boosters, ear cleaners & flea spot-on.",
+    mart_ask_stock: "Ask stock via WhatsApp",
+
+    social_eyebrow: "Community & Local Proof",
+    social_title: "Trusted by pet parents across Taman Melawati & KL.",
+    social_lead:
+      "Follow our daily boarding updates, fluffy grooming transformations, and new Pet Mart arrivals on Instagram and Facebook.",
+    rev1_text:
+      "“Super clean cat hotel and the staff always update us with photos. My two indoor cats came back happy and relaxed after our 5-day trip.”",
+    rev1_author: "Aina & Farhan",
+    rev1_loc: "Taman Melawati • Deluxe Cat Hotel",
+    rev2_text:
+      "“Best cat grooming near Wangsa Maju! They handled my long-haired Ragdoll so gently, no stress at all and the coat stayed silky for weeks.”",
+    rev2_author: "Daniel Lim",
+    rev2_loc: "Wangsa Maju • Long Hair Grooming",
+    rev3_text:
+      "“So convenient having a pet mart right above Farmasi Melawati. I always WhatsApp to check tofu litter stock and pick it up on my way home.”",
+    rev3_author: "Nurul Hidayah",
+    rev3_loc: "Kemensah • Pet Mart Regular",
+
+    faq_eyebrow: "Common Questions",
+    faq_title: "Good to know before you visit.",
+    faq_q1: "Where exactly is Petz Planet Global located in Taman Melawati?",
+    faq_a1:
+      "We are located at No. 3A (1st Floor), Jalan E-1, Phase 4, Taman Melawati, 53100 Kuala Lumpur — directly on the 1st floor above Farmasi Melawati, between LaundryLot (24 Jam) and Pusat Servis Hi-Rev. Look for staircase entrance Door 3A on the right side of Farmasi Melawati.",
+    faq_q2: "How much does Cat Hotel boarding cost per night?",
+    faq_a2:
+      "Our Superior Suite is RM35/night/cat (max 2 cats) and Deluxe Condo is RM40/night/cat (max 3 cats). Additional cats sharing the same suite are just RM15/night. Both tiers include premium food, filtered water, premium litter, 2x daily playtime, air-conditioning with ventilation, and 24-hour CCTV.",
+    faq_q3: "What is included in Basic Cat Grooming and how much is it?",
+    faq_a3:
+      "Basic Grooming is RM45 for Short & Medium Hair cats and RM55–RM70 for Long Hair cats. It includes a bath with basic shampoo, blow dry, ears/eyes/face clean up, nails trimming, and paws & sanitary trimming. Basic Grooming with a Lion Cut is RM80–RM110.",
+    faq_q4: "Do I need an appointment for Pet Grooming or Cat Hotel?",
+    faq_a4:
+      "Yes, we strongly recommend booking via WhatsApp (+60 16-952 1349) in advance — especially for weekends, school holidays, and festive seasons like Hari Raya and CNY. For Pet Mart retail shopping, walk-ins are welcome daily during operating hours.",
+    faq_q5: "What do I need to bring when checking my cat into the Pet Hotel?",
+    faq_a5:
+      "Please bring your cat's up-to-date vaccination card (physical or clear photo), ensure flea/tick prevention is active, and bring your cat's own food if they follow a special or veterinary diet.",
+
+    loc_eyebrow: "Visit Us • Phase 4, Taman Melawati",
+    loc_title: "Easy to find on Jalan E-1, right above Farmasi Melawati.",
+    loc_lead:
+      "Serving pet owners across Taman Melawati, Wangsa Maju, Kemensah, Setiawangsa, Ulu Klang, and Greater Kuala Lumpur.",
+    wf_badge: "1st Floor • Entrance Door 3A",
+    wf_title: "1st-Floor Wayfinding & Parking Guide",
+    wf_s1: "Spot the large navy “PETZ PLANET” signboard directly above Farmasi Melawati on Jalan E-1, Phase 4.",
+    wf_s2: "We are right between LaundryLot (24 Jam) on the left and Pusat Servis Hi-Rev on the right.",
+    wf_s3: "Use the dedicated staircase entrance labeled Door 3A on the right side of Farmasi Melawati to come up to the 1st Floor.",
+    wf_s4: "Street-level commercial parking bays are available directly in front of the shop row along Jalan E-1.",
+    btn_gmaps: "Open in Google Maps",
+    btn_waze: "Open in Waze",
+    contact_addr_label: "Store Address",
+    contact_hours_label: "Operating Hours",
+    contact_hours_val: "Mon–Sat: 10:00 AM – 7:00 PM • Sun: 10:00 AM – 2:00 PM",
+    contact_hours_note: "Public holiday hours may vary — WhatsApp to confirm.",
+    contact_primary_label: "Primary WhatsApp & Hotline",
+    contact_secondary_label: "Secondary Contact Line",
+    btn_wa_chat: "WhatsApp Now",
+    btn_call: "Call",
+
+    footer_desc:
+      "Taman Melawati's one-stop neighborhood Pet Hotel, Cat Grooming Saloon, and Pet Mart at Jalan E-1, Phase 4, Kuala Lumpur.",
+    footer_services: "Services",
+    footer_connect: "Connect",
+    footer_areas: "Areas We Serve",
+    footer_pdpa:
+      "PDPA Notice: Inquiry details shared via WhatsApp are used solely to coordinate your pet care booking or retail stock request in accordance with Malaysia's Personal Data Protection Act 2010.",
+    fab_label: "WhatsApp Booking",
+    sticky_wa: "Book via WhatsApp",
+    sticky_call: "Call"
+  },
+
+  bm: {
+    promo_text: "Slot Hotel Kucing Cuti Sekolah & Musim Perayaan di Taman Melawati cepat penuh.",
+    promo_cta: "Tempah di WhatsApp",
+
+    nav_hotel: "Hotel Kucing",
+    nav_grooming: "Grooming",
+    nav_mart: "Pet Mart",
+    nav_gallery: "Galeri",
+    nav_location: "Lokasi",
+    nav_cta: "Tempah WhatsApp",
+
+    hero_badge: "Taman Melawati, Kuala Lumpur • Tingkat 1 Atas Farmasi Melawati",
+    hero_title: "Penjagaan Haiwan Lengkap Di Bawah Satu Bumbung Di Taman Melawati.",
+    hero_subtitle:
+      "Hotel Kucing berhawa dingin dengan CCTV 24 jam, Salun Grooming Kucing yang mesra, dan Pet Mart lengkap — semuanya di Jalan E-1, Fasa 4.",
+    hero_cta_primary: "Tempah via WhatsApp",
+    hero_cta_secondary: "Lihat Perkhidmatan",
+    trust_rating: "4.8★ Kedai Haiwan Pilihan",
+    trust_cctv: "CCTV 24 Jam & Bilik Air-Cond",
+    trust_walkin: "Pet Mart Walk-In Setiap Hari",
+    trust_wa: "Tempahan WhatsApp Pantas",
+    hero_status_title: "Buka Hari Ini • Taman Melawati",
+    hero_status_hours: "Isn–Sab 10:00 PG–7:00 PTG • Ahad 10:00 PG–2:00 PTG",
+
+    pillars_eyebrow: "Tiga Teras, Satu Kedai Dipercayai",
+    pillars_title: "Semua keperluan si bulus anda di Fasa 4, Taman Melawati.",
+    pillars_lead:
+      "Sama ada anda bercuti ke luar kawasan, perlukan mandian grooming bulanan, atau mahu beli pasir & makanan kucing segera, Petz Planet Global sedia membantu.",
+
+    p1_badge: "Hotel Kucing",
+    p1_title: "Boarding Kucing Berhawa Dingin",
+    p1_desc:
+      "Bilik Superior & Deluxe dengan ventilasi udara, CCTV 24 jam, makanan premium, air bertapis dan 2x waktu bermain luar sangkar.",
+    p1_price: "Bermula RM35 / malam",
+    p1_link: "Kira anggaran",
+
+    p2_badge: "Grooming Kucing",
+    p2_title: "Salun Grooming Lembut",
+    p2_desc:
+      "Basic Grooming & Lion Cut yang tenang — mandian, blow-dry, cuci telinga/mata/muka, potong kuku dan kemasan bulu.",
+    p2_price: "Bermula RM45 / sesi",
+    p2_link: "Tempah slot",
+
+    p3_badge: "Pet Mart",
+    p3_title: "Kedai Barangan Haiwan",
+    p3_desc:
+      "Makanan kering & basah, snek, pasir tofu & bentonit, mainan serta vitamin. Semak stok jenama via WhatsApp sebelum datang.",
+    p3_price: "Walk-In & Semak Stok",
+    p3_link: "Lihat kategori",
+
+    hotel_eyebrow: "Hotel Kucing • Taman Melawati",
+    hotel_title: "Penginapan selamat, sejuk & selesa semasa anda bercuti.",
+    hotel_lead:
+      "Direka untuk ketenangan hati pemilik kucing. Setiap tetamu menikmati penghawa dingin penuh dengan pengudaraan segar, pemantauan CCTV 24 jam dan 2x masa bermain harian.",
+    hotel_cap_1: "Bilik hotel kucing moden, bersih & berventilasi dengan air bertapis",
+    hotel_cap_2: "2x waktu bermain harian yang dipantau di luar sangkar",
+    hotel_sup_name: "Superior Suite",
+    hotel_sup_tag: "Maks 2 Ekor",
+    hotel_sup_extra: "Maksimum 2 ekor • +RM15/malam untuk kucing tambahan",
+    hotel_del_name: "Deluxe Condo",
+    hotel_del_tag: "Paling Popular",
+    hotel_del_extra: "Maksimum 3 ekor • +RM15/malam untuk kucing tambahan",
+    hotel_f_food: "Makanan premium & air bertapis",
+    hotel_f_litter: "Pasir kucing premium",
+    hotel_f_play: "2x masa bermain di luar sangkar setiap hari",
+    hotel_f_ac: "Berhawa dingin penuh dengan sistem pengudaraan",
+    hotel_f_cctv: "Pemantauan CCTV 24 jam",
+    hotel_f_bed: "Alas tidur lembut disediakan",
+    hotel_f_toy: "Satu mainan kucing di dalam bilik",
+    hotel_checklist_title: "Senarai Semak Wajib Sebelum Check-In",
+    hotel_ratecard_btn: "Lihat Kad Harga Rasmi",
+    chk_1: "Kad vaksinasi terkini (bawa kad fizikal atau gambar jelas)",
+    chk_2: "Rawatan kutu & hama terkini sebelum check-in",
+    chk_3: "Bawa makanan sendiri jika kucing mengamalkan diet khas",
+    chk_4: "Kucing mestilah sihat dan bebas daripada simptom berjangkit",
+
+    est_title: "Pengira Anggaran Hotel Kucing",
+    est_desc: "Kira jumlah penginapan dan hantar mesej tempahan siap-isi terus ke WhatsApp kami.",
+    est_room_label: "Jenis Bilik",
+    est_cats_label: "Bilangan Kucing",
+    est_checkin: "Tarikh Check-In",
+    est_checkout: "Tarikh Check-Out",
+    est_notes: "Diet Khas / Nota (Pilihan)",
+    est_notes_ph: "cth., Kucing indoor, bawa kibbles sendiri, mohon update gambar harian",
+    est_total_label: "Anggaran Jumlah Penginapan",
+    est_btn: "Tempah Hotel Kucing via WhatsApp",
+
+    groom_eyebrow: "Grooming Kucing • Cat Saloon",
+    groom_title: "Bulu gebu, kuku kemas, tanpa tekanan.",
+    groom_lead:
+      "Salun grooming kucing kami di Taman Melawati memastikan setiap sesi dijalankan dengan sabar dan bersih — daripada mandian asas bulanan hingga potongan Lion Cut.",
+    groom_cap_1: "Pengeringan lembut & penjagaan bulu di meja grooming bersih",
+    groom_cap_2: "Hasil bulu gebu, kemas dan sihat berseri",
+    groom_basic_name: "Basic Grooming",
+    groom_basic_tag: "Penjagaan Bulanan",
+    groom_basic_note: "Bulu Pendek & Sederhana: RM45 • Bulu Panjang: RM55 – RM70",
+    groom_lion_name: "Basic Grooming + Lion Cut",
+    groom_lion_tag: "Gaya Penuh",
+    groom_lion_note: "Mandian kebersihan penuh + potongan gaya Lion Cut (RM80 – RM110)",
+    groom_f1: "Mandian dengan syampu asas lembut",
+    groom_f2: "Pengeringan (blow dry) mesra kucing",
+    groom_f3: "Pembersihan telinga, mata & muka",
+    groom_f4: "Potongan kuku yang kemas",
+    groom_f5: "Kemasan tapak kaki & kawasan sanitari",
+    groom_f6: "Potongan penuh gaya Lion Cut",
+    groom_f7: "Pemeriksaan bulu bergumpal & kemasan lembut",
+    groom_addons_title: "Rawatan Tambahan Pilihan (Hubungi untuk Harga)",
+    addon_med: "Mandian Berubat (Medicated)",
+    addon_deshed: "Rawatan Kurang Gugur (De-Shedding)",
+    addon_flea: "Rawatan Kutu & Hama",
+    addon_demat: "Buang Bulu Bergumpal",
+
+    gq_title: "Tempah Slot Grooming Pantas",
+    gq_desc: "Pilih jenis bulu kucing dan hari pilihan anda untuk tempah slot hujung minggu atau hari bekerja.",
+    gq_pkg_label: "Pakej & Jenis Bulu",
+    gq_addons_label: "Rawatan Tambahan (Pilihan)",
+    gq_day_label: "Hari / Masa Pilihan",
+    gq_pet_label: "Baka / Nama Kucing (Pilihan)",
+    gq_pet_ph: "cth., Mimi (Persian, 4kg)",
+    gq_est_label: "Kadar Rujukan Pakej",
+    gq_btn: "Tempah Slot Grooming via WhatsApp",
+
+    mart_eyebrow: "Pet Mart • Kedai Barangan Haiwan",
+    mart_title: "Keperluan harian si bulus, tersedia di Tingkat 1.",
+    mart_lead:
+      "Dapatkan makanan, pasir, snek, dan aksesori berkualiti di Taman Melawati — atau WhatsApp kami dahulu untuk semak stok jenama kegemaran anda.",
+    mart_box_title: "Cari jenama atau perisa tertentu?",
+    mart_box_desc:
+      "Taip nama produk di bawah dan tekan sekali untuk sahkan stok terkini bersama pasukan Taman Melawati kami sebelum datang.",
+    mart_input_ph: "cth., Pasir tofu, Royal Canin Indoor 2kg...",
+    mart_search_btn: "Semak Stok di WhatsApp",
+    mart_c1_t: "Makanan Kering & Basah",
+    mart_c1_d: "Formula anak kucing, dewasa, hairball & sensitif dari jenama dipercayai.",
+    mart_c2_t: "Snek & Treats",
+    mart_c2_d: "Snek berkrim, daging freeze-dried dan biskut penjagaan gigi.",
+    mart_c3_t: "Pasir Kucing & Kebersihan",
+    mart_c3_d: "Pasir tofu, bentonit, bekas pasir, penyodok & pewangi.",
+    mart_c4_t: "Mainan & Aksesori",
+    mart_c4_d: "Tiang cakar, mainan interaktif, mangkuk seramik & sangkar bawa.",
+    mart_c5_t: "Vitamin & Suplemen",
+    mart_c5_d: "Vitamin bulu, penggalak imun, pencuci telinga & ubat kutu.",
+    mart_ask_stock: "Tanya stok di WhatsApp",
+
+    social_eyebrow: "Komuniti & Ulasan Pelanggan",
+    social_title: "Dipercayai pemilik haiwan di Taman Melawati & KL.",
+    social_lead:
+      "Ikuti perkembangan harian kucing boarding, hasil grooming gebu dan stok baharu Pet Mart di Instagram serta Facebook.",
+    rev1_text:
+      "“Hotel kucing sangat bersih dan staf selalu hantar update gambar. Dua kucing indoor saya balik gembira dan tenang selepas 5 hari kami bercuti.”",
+    rev1_author: "Aina & Farhan",
+    rev1_loc: "Taman Melawati • Deluxe Cat Hotel",
+    rev2_text:
+      "“Grooming kucing terbaik berdekatan Wangsa Maju! Mereka uruskan Ragdoll saya dengan sangat lembut, bulu kekal wangi dan gebu.”",
+    rev2_author: "Daniel Lim",
+    rev2_loc: "Wangsa Maju • Grooming Bulu Panjang",
+    rev3_text:
+      "“Sangat mudah ada pet mart di atas Farmasi Melawati. Saya selalu WhatsApp semak stok pasir tofu dan terus singgah ambil masa balik kerja.”",
+    rev3_author: "Nurul Hidayah",
+    rev3_loc: "Kemensah • Pelanggan Tetap Pet Mart",
+
+    faq_eyebrow: "Soalan Lazim",
+    faq_title: "Info berguna sebelum anda berkunjung.",
+    faq_q1: "Di manakah lokasi tepat Petz Planet Global di Taman Melawati?",
+    faq_a1:
+      "Kami terletak di No. 3A (Tingkat 1), Jalan E-1, Fasa 4, Taman Melawati, 53100 Kuala Lumpur — betul-betul di Tingkat 1 atas Farmasi Melawati, antara LaundryLot (24 Jam) dan Pusat Servis Hi-Rev. Naik melalui pintu tangga 3A di sebelah kanan Farmasi Melawati.",
+    faq_q2: "Berapakah harga Hotel Kucing untuk satu malam?",
+    faq_a2:
+      "Superior Suite ialah RM35/malam/ekor (maks 2 ekor) dan Deluxe Condo ialah RM40/malam/ekor (maks 3 ekor). Kucing tambahan dalam bilik sama hanya RM15/malam. Termasuk makanan premium, air bertapis, pasir premium, 2x waktu bermain, air-cond dan CCTV 24 jam.",
+    faq_q3: "Apakah yang termasuk dalam Basic Grooming dan berapakah harganya?",
+    faq_a3:
+      "Basic Grooming ialah RM45 untuk bulu pendek/sederhana dan RM55–RM70 untuk bulu panjang. Ia merangkumi mandian syampu asas, blow dry, cuci telinga/mata/muka, potong kuku serta kemasan tapak kaki & sanitari. Basic Grooming dengan Lion Cut ialah RM80–RM110.",
+    faq_q4: "Perlukah saya membuat temu janji untuk Grooming atau Hotel Kucing?",
+    faq_a4:
+      "Ya, kami amat menggalakkan tempahan awal melalui WhatsApp (+60 16-952 1349) terutamanya untuk hujung minggu, cuti sekolah dan musim perayaan. Untuk Pet Mart, anda boleh terus walk-in setiap hari.",
+    faq_q5: "Apakah yang perlu dibawa semasa check-in Hotel Kucing?",
+    faq_a5:
+      "Sila bawa kad vaksinasi terkini (fizikal atau gambar jelas), pastikan rawatan kutu/hama telah dilakukan, dan bawa makanan sendiri jika kucing anda mengamalkan diet khas.",
+
+    loc_eyebrow: "Kunjungi Kami • Fasa 4, Taman Melawati",
+    loc_title: "Mudah dicari di Jalan E-1, atas Farmasi Melawati.",
+    loc_lead:
+      "Melayani pemilik haiwan di Taman Melawati, Wangsa Maju, Kemensah, Setiawangsa, Ulu Klang dan seluruh Kuala Lumpur.",
+    wf_badge: "Tingkat 1 • Pintu Masuk 3A",
+    wf_title: "Panduan Pintu Masuk Tingkat 1 & Parkir",
+    wf_s1: "Cari papan tanda besar “PETZ PLANET” berwarna biru gelap di atas Farmasi Melawati di Jalan E-1, Fasa 4.",
+    wf_s2: "Kedai kami terletak di antara LaundryLot (24 Jam) di sebelah kiri dan Pusat Servis Hi-Rev di sebelah kanan.",
+    wf_s3: "Masuk melalui pintu tangga bernombor 3A di sebelah kanan Farmasi Melawati untuk naik ke Tingkat 1.",
+    wf_s4: "Ruang parkir komersial disediakan terus di hadapan deretan kedai sepanjang Jalan E-1.",
+    btn_gmaps: "Buka di Google Maps",
+    btn_waze: "Buka di Waze",
+    contact_addr_label: "Alamat Kedai",
+    contact_hours_label: "Waktu Operasi",
+    contact_hours_val: "Isn–Sab: 10:00 PG – 7:00 PTG • Ahad: 10:00 PG – 2:00 PTG",
+    contact_hours_note: "Waktu cuti umum mungkin berbeza — WhatsApp untuk pengesahan.",
+    contact_primary_label: "WhatsApp Utama & Talian",
+    contact_secondary_label: "Talian Hubungan Kedua",
+    btn_wa_chat: "WhatsApp Sekarang",
+    btn_call: "Telefon",
+
+    footer_desc:
+      "Pusat sehenti Hotel Kucing, Salun Grooming dan Pet Mart di Jalan E-1, Fasa 4, Taman Melawati, Kuala Lumpur.",
+    footer_services: "Perkhidmatan",
+    footer_connect: "Hubungi Kami",
+    footer_areas: "Kawasan Liputan",
+    footer_pdpa:
+      "Notis PDPA: Maklumat pertanyaan melalui WhatsApp hanya digunakan untuk mengurus tempahan penjagaan haiwan atau semakan stok anda selaras dengan Akta Perlindungan Data Peribadi 2010 Malaysia.",
+    fab_label: "Tempah WhatsApp",
+    sticky_wa: "Tempah via WhatsApp",
+    sticky_call: "Telefon"
+  }
+};
