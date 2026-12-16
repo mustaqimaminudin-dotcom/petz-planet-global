@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mustaqimaminudin-dotcom.github.io/petz-planet-global/sitemap.xml
