@@ -1,0 +1,16 @@
+{
+  "name": "Petz Planet Global — Taman Melawati",
+  "short_name": "Petz Planet",
+  "description": "Pet Hotel, Cat Grooming Saloon & Pet Mart at No. 3A (1st Floor), Jalan E-1, Phase 4, Taman Melawati, Kuala Lumpur.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "225x225",
+      "type": "image/png"
+    }
+  ]
+}
